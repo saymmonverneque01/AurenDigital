@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AUREN Digital Studio | Sites e Gestão de Tráfego Pago</title>
+<meta name="description" content="Design, tecnologia e estratégia para posicionar sua marca no digital: sites profissionais e gestão de tráfego pago para empresas e profissionais de excelência.">
+<meta name="theme-color" content="#0C0C0B">
+<link rel="canonical" href="https://aurendigital.vercel.app/">
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="AUREN Digital Studio">
+<meta property="og:title" content="AUREN Digital Studio | Sites e Gestão de Tráfego Pago">
+<meta property="og:description" content="Design, tecnologia e estratégia para posicionar sua marca no digital: sites profissionais e gestão de tráfego pago para empresas e profissionais de excelência.">
+<meta property="og:url" content="https://aurendigital.vercel.app/">
+<meta property="og:image" content="https://aurendigital.vercel.app/og-image.jpg">
+<meta property="og:image:secure_url" content="https://aurendigital.vercel.app/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AUREN Digital Studio: sites que impulsionam grandes negócios">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AUREN Digital Studio | Sites e Gestão de Tráfego Pago">
+<meta name="twitter:description" content="Sites profissionais e gestão de tráfego pago para empresas e profissionais de excelência.">
+<meta name="twitter:image" content="https://aurendigital.vercel.app/og-image.jpg">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0C0C0B; --coal:#161614; --line:#2A2926; --sand:#F1EEE7; --mute:#A8A49A;
+  --gold:#F0B429; --wa:#25D366; --wa-ink:#07140B;
+  --display:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --text:'Instrument Sans','Helvetica Neue',Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--sand);font-family:var(--text);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+::selection{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--gold);color:var(--ink);padding:.6rem 1rem;border-radius:4px;font-weight:600;z-index:200}
+.skip:focus{top:1rem}
+.wrap{width:100%;max-width:1280px;margin-inline:auto;padding-inline:clamp(1.25rem,4vw,3rem)}
+.wrap.wide{max-width:1480px}
+.wrap.narrow{max-width:1040px}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;line-height:1}
+h2{font-size:clamp(2.25rem,5vw,4.25rem)}
+.lead{color:var(--mute);max-width:56ch}
+
+/* Régua Auren: linha fina de seção */
+.rule{display:flex;align-items:center;gap:1rem;font-size:.9rem;font-weight:600;color:var(--gold);margin-bottom:2.5rem}
+.rule::after{content:"";flex:1;height:1px;background:currentColor;opacity:.45;transform-origin:left;transform:scaleX(1);transition:transform 1.1s var(--ease) .15s}
+.js .rule:not(.in)::after{transform:scaleX(0)}
+.on-sand .rule{color:var(--ink)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.85rem 1.6rem;border-radius:4px;font-weight:600;font-size:1rem;transition:background .2s,border-color .2s,color .2s}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.btn-wa{background:var(--wa);color:var(--wa-ink)}
+.btn-wa:hover{background:#4be586}
+.btn-ghost{border:1px solid #55524B;color:var(--sand)}
+.btn-ghost:hover{border-color:var(--sand)}
+.btn-ghost svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+
+/* Header */
+header.top{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(12,12,11,.94);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand svg{width:30px;height:30px;color:var(--gold)}
+.brand b{display:block;font-family:var(--display);font-size:1.25rem;letter-spacing:.14em;line-height:1}
+.brand small{display:block;font-size:.72rem;letter-spacing:.2em;color:var(--gold);font-weight:600;margin-top:3px}
+.nav{display:none;align-items:center;gap:2rem;font-size:.95rem;font-weight:500}
+.nav a:not(.btn){color:var(--mute);transition:color .2s}
+.nav a:not(.btn):hover{color:var(--sand)}
+.nav .btn{min-height:44px;padding:.6rem 1.25rem;font-size:.95rem}
+.burger{background:none;border:1px solid var(--line);border-radius:4px;color:var(--gold);width:48px;height:48px;cursor:pointer}
+.burger svg{width:22px;height:22px;margin:auto;stroke:currentColor;stroke-width:2;fill:none}
+.mnav{display:none;border-top:1px solid var(--line);padding:1rem clamp(1.25rem,4vw,3rem) 1.5rem;background:var(--ink)}
+.mnav.open{display:grid;gap:.25rem}
+.mnav a:not(.btn){padding:.8rem 0;border-bottom:1px solid var(--line)}
+.mnav .btn{margin-top:1rem}
+@media(min-width:900px){.nav{display:flex}.burger,.mnav{display:none!important}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:9.5rem 0 4.5rem}
+.glyph{position:absolute;right:-6vw;top:5rem;width:min(62vw,760px);color:var(--gold);opacity:.14;pointer-events:none;will-change:transform}
+.glyph svg{width:100%;height:auto;fill:none;stroke:currentColor;stroke-width:.5}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;gap:3.5rem}
+.kicker{display:flex;align-items:center;gap:.7rem;font-weight:600;font-size:.95rem;color:var(--gold);margin-bottom:1.75rem}
+.kicker::before{content:"";width:10px;height:10px;background:var(--gold);flex:none}
+h1{font-size:clamp(1.8rem,7.4vw,4.4rem);line-height:.98;letter-spacing:-.035em}
+.line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.line>span{display:block}
+.hero p.lead{margin-top:2rem;font-size:clamp(1.05rem,1.6vw,1.25rem);color:#C9C5BB}
+.hero p.lead+p.lead{margin-top:1rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.5rem}
+.svc-list{align-self:end;border-top:1px solid var(--line)}
+.svc-list a{display:grid;gap:.35rem;padding:1.4rem 0;border-bottom:1px solid var(--line);transition:padding .3s var(--ease)}
+.svc-list a:hover{padding-left:.75rem}
+.svc-list b{font-family:var(--display);font-size:1.6rem;letter-spacing:-.02em;font-weight:700}
+.svc-list span{color:var(--mute);font-size:.98rem}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:4.5rem;padding-top:2rem;border-top:1px solid var(--line)}
+.proof b{display:block;font-family:var(--display);font-size:clamp(1.3rem,3vw,2.4rem);letter-spacing:-.02em;color:var(--gold);line-height:1.1}
+.proof span{display:block;margin-top:.4rem;font-size:.85rem;color:var(--mute)}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.6fr 1fr;align-items:end}h1{font-size:clamp(2.4rem,4.8vw,4.4rem)}}
+
+/* Serviços (fundo claro, coluna estreita) */
+.services{background:var(--sand);color:var(--ink);padding:6rem 0}
+.services h2{max-width:20ch;font-size:clamp(2.1rem,4.4vw,3.6rem)}
+.services .intro{margin-top:1.75rem;max-width:52ch;color:#3F3D38}
+.svc-cols{display:grid;gap:3rem;margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--ink)}
+.svc-cols h3{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:.9rem}
+.svc-cols p{color:#3F3D38;max-width:40ch}
+.svc-cols .tags{margin-top:1.5rem}
+.svc-cols .tags li{border-color:var(--ink);color:var(--ink)}
+.services .cta-row{margin-top:3rem}
+@media(min-width:760px){.svc-cols{grid-template-columns:1fr 1fr;gap:4rem}}
+
+/* Portfólio (largo, quebra o grid) */
+.portfolio{padding:6.5rem 0;border-bottom:1px solid var(--line)}
+.portfolio h2{margin-bottom:1.5rem;max-width:24ch}
+.portfolio .lead{margin-bottom:3.5rem}
+.grid{display:grid;gap:4rem 2.5rem}
+.proj{display:flex;flex-direction:column;gap:1.5rem}
+.frame{border:1px solid var(--line);background:var(--coal);border-radius:4px;overflow:hidden}
+.urlbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 1rem;border-bottom:1px solid var(--line);font-size:.85rem;color:var(--mute)}
+.urlbar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.urlbar a{color:var(--mute);flex:none;display:grid;place-items:center;width:32px;height:32px}
+.urlbar a:hover{color:var(--gold)}
+.urlbar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+.urlbar .dots{width:8px;height:8px;border-radius:50%;background:#3A3833;box-shadow:14px 0 #3A3833,28px 0 #3A3833;margin-right:28px;flex:none}
+.shot{position:relative;aspect-ratio:16/10;overflow:hidden;display:none}
+.shot iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.4));filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.proj:hover .shot iframe,.proj:focus-within .shot iframe{filter:none}
+.shot-link{position:absolute;inset:0;display:flex;align-items:flex-end;padding:1rem}
+.shot-link span{background:var(--gold);color:var(--ink);font-weight:600;font-size:.9rem;padding:.5rem .9rem;border-radius:4px;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s var(--ease)}
+.proj:hover .shot-link span,.shot-link:focus-visible span{opacity:1;transform:none}
+.mob{display:grid;gap:.5rem;padding:3.5rem 1.5rem}
+.mob b{font-family:var(--display);font-size:2rem;line-height:1;letter-spacing:-.03em}
+.mob span{color:var(--mute);font-size:.95rem}
+@media(min-width:640px){.shot{display:block}.mob{display:none}}
+.meta{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;color:var(--mute)}
+.meta em{font-style:normal;color:var(--gold);font-weight:600}
+.proj h3{font-size:clamp(1.5rem,2.6vw,2.2rem);letter-spacing:-.025em;line-height:1.08}
+.proj p{color:#C9C5BB;max-width:54ch}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.tags li{font-size:.85rem;border:1px solid #3A3833;border-radius:3px;padding:.25rem .65rem;color:var(--sand)}
+.visit{align-self:flex-start;color:var(--gold);font-weight:600;font-size:.95rem;border-bottom:1px solid currentColor;padding-bottom:2px;overflow-wrap:anywhere;transition:color .2s}
+.visit:hover{color:var(--sand)}
+.feature .frame{border-color:#55524B}
+.feature h3{font-size:clamp(1.9rem,4vw,3.4rem)}
+.badge{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:.85rem;padding:.2rem .6rem;border-radius:3px;margin-right:.75rem}
+@media(min-width:960px){
+  .grid{grid-template-columns:repeat(12,1fr)}
+  .p12{grid-column:span 12}.p7{grid-column:span 7}.p5{grid-column:span 5}
+  .feature{display:grid;grid-template-columns:1.9fr 1fr;gap:3rem;align-items:end}
+  .rev{display:grid;grid-template-columns:1fr 1.5fr;gap:3rem;align-items:center}
+  .rev .frame{order:2}
+}
+/* Cortina nas prévias */
+.js .shot{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s var(--ease)}
+.js .proj.in .shot{clip-path:inset(0)}
+
+/* Diferenciais */
+.diff{padding:7rem 0}
+.diff-grid{display:grid;gap:3.5rem}
+.diff h2{margin-bottom:1.75rem;font-size:clamp(2rem,3.6vw,3.2rem)}
+.diff .lead{margin-bottom:1rem}
+.ledger{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ledger li{display:grid;grid-template-columns:auto 1fr;gap:1.5rem;padding:1.75rem 0;border-bottom:1px solid var(--line)}
+.ledger .n{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,6vw,4.5rem);line-height:.9;color:transparent;-webkit-text-stroke:1px var(--gold);min-width:2ch}
+.ledger h3{font-size:1.6rem;letter-spacing:-.02em;margin-bottom:.5rem}
+.ledger p{color:var(--mute);max-width:44ch}
+@media(min-width:960px){.diff-grid{grid-template-columns:5fr 7fr;gap:6rem}.diff-grid>div:first-child{position:sticky;top:110px;align-self:start}}
+
+/* Contato */
+.contact{padding:7rem 0 6rem;border-top:1px solid var(--line);background:var(--coal)}
+.contact h2{font-size:clamp(2.1rem,5vw,4.5rem);line-height:1;max-width:20ch}
+.contact .lead{margin-top:2rem;font-size:1.15rem;color:#C9C5BB}
+.contact .cta-row{margin-top:2.5rem}
+.contact .micro{margin-top:1rem;font-size:.9rem;color:var(--mute)}
+
+/* Rodapé */
+footer{position:relative;overflow:hidden;background:var(--ink);border-top:1px solid var(--line);padding:2.5rem 0 0;color:var(--mute);font-size:.9rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.foot b{font-family:var(--display);color:var(--sand);letter-spacing:.12em;margin-right:.5rem}
+.word{font-family:var(--display);font-weight:800;font-size:clamp(5rem,27vw,24rem);line-height:.78;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px #3A3833;margin:2rem 0 -.17em;white-space:nowrap;user-select:none}
+
+/* Contador de entrada */
+#loader{display:none}
+.js #loader{position:fixed;inset:0;z-index:300;background:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;transition:transform .9s var(--ease)}
+#loader.done{transform:translateY(-100%)}
+#loader .lg{display:flex;align-items:center;gap:1rem;color:var(--gold)}
+#loader .lg svg{width:54px;height:54px}
+#loader .lg b{display:block;font-family:var(--display);font-size:2rem;letter-spacing:.16em;color:var(--sand);line-height:1}
+#loader .lg small{display:block;font-size:.8rem;letter-spacing:.24em;margin-top:5px;font-weight:600}
+#count{font-family:var(--display);font-weight:800;font-size:clamp(5rem,20vw,11rem);line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#count sup{font-size:.4em;vertical-align:top;color:var(--gold);margin-left:.1em}
+#bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+body.lock{overflow:hidden}
+
+/* Animações de entrada (após o contador) */
+.js .line>span{transform:translateY(112%);transition:transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js .ready .line>span{transform:none}
+.js .hr{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .ready .hr{opacity:1;transform:none}
+.js .glyph{opacity:0;transition:opacity 1.6s ease .5s}
+.js .ready .glyph{opacity:.14}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .word{transform:translateY(40%);opacity:0;transition:transform 1.4s var(--ease),opacity 1.4s}
+.js .word.in{transform:none;opacity:1}
+
+/* Como funciona */
+.steps{padding:6.5rem 0;border-bottom:1px solid var(--line)}
+.steps h2{max-width:22ch;font-size:clamp(2.1rem,4.4vw,3.6rem);margin-bottom:1.5rem}
+.steps .lead{margin-bottom:3.5rem}
+.step-grid{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem}
+.step{display:grid;align-content:start;gap:1rem;padding:2rem 1.75rem;border:1px solid var(--line);background:var(--coal);border-radius:4px;transition:border-color .3s}
+.step:hover{border-color:#55524B}
+.step .n{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,6vw,4.5rem);line-height:.9;color:transparent;-webkit-text-stroke:1px var(--gold)}
+.step h3{font-size:1.6rem;letter-spacing:-.02em}
+.step p{color:var(--mute);max-width:40ch}
+@media(min-width:900px){.step-grid{grid-template-columns:repeat(3,1fr);gap:1.5rem}}
+/* FAQ */
+.faq{padding:7rem 0;border-top:1px solid var(--line)}
+.faq-grid{display:grid;gap:3rem}
+.faq h2{font-size:clamp(2rem,3.6vw,3.2rem)}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item h3{font-size:inherit;letter-spacing:normal;line-height:inherit}
+.faq-q{width:100%;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.5rem 0;background:none;border:0;color:var(--sand);font-family:var(--display);font-weight:700;font-size:clamp(1.15rem,2vw,1.4rem);letter-spacing:-.02em;line-height:1.2;text-align:left;cursor:pointer;transition:color .2s}
+.faq-q:hover{color:var(--gold)}
+.faq-q i{position:relative;flex:none;width:18px;height:18px;color:var(--gold)}
+.faq-q i::before,.faq-q i::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:currentColor;transition:transform .35s var(--ease)}
+.faq-q i::after{transform:rotate(90deg)}
+.faq-item.open .faq-q i::after{transform:rotate(0)}
+.faq-a{display:grid;grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{color:var(--mute);max-width:60ch;padding-bottom:1.5rem}
+.js .faq-a{grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.js .faq-a>div{visibility:hidden;transition:visibility 0s .4s}
+.js .faq-item.open .faq-a{grid-template-rows:1fr}
+.js .faq-item.open .faq-a>div{visibility:visible;transition-delay:0s}
+@media(min-width:960px){.faq-grid{grid-template-columns:5fr 7fr;gap:6rem}.faq-grid>div:first-child{position:sticky;top:110px;align-self:start}}
+/* Botão flutuante de WhatsApp */
+.wa-float{position:fixed;right:1.5rem;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:var(--wa);color:var(--wa-ink);box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);transition:transform .25s var(--ease),background .2s,box-shadow .25s}
+.wa-float svg{width:28px;height:28px;fill:currentColor}
+.wa-float:hover{transform:scale(1.07);background:#4be586;box-shadow:0 12px 30px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1)}
+@media(max-width:639px){.wa-float{right:1rem;width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js #loader{display:none}
+  .js .line>span,.js .hr,.js .rv,.js .word{opacity:1;transform:none}
+  .js .glyph{opacity:.14}
+  .js .rule::after{transform:none}
+  .js .shot{clip-path:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Em quanto tempo meu site fica pronto?", "acceptedAnswer": {"@type": "Answer", "text": "Landing pages de alta conversão ficam prontas em média de 7 a 10 dias úteis. Sites institucionais completos levam de 12 a 20 dias úteis, dependendo da complexidade e do envio de materiais."}}, {"@type": "Question", "name": "Posso contratar apenas o site ou apenas a gestão de tráfego pago?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Você pode contratar os serviços separadamente conforme a necessidade atual do seu negócio, ou unir os dois para ter a estrutura completa de atração e conversão."}}, {"@type": "Question", "name": "Como funciona o investimento nos anúncios (Google e Meta)?", "acceptedAnswer": {"@type": "Answer", "text": "O valor investido diretamente nas plataformas (Google Ads e Instagram/Facebook) é pago por você direto à ferramenta, com total transparência. Nós cuidamos de toda a estratégia, criação e otimização diária das campanhas."}}, {"@type": "Question", "name": "Vocês cuidam dos textos (copy) ou eu preciso escrever?", "acceptedAnswer": {"@type": "Answer", "text": "Nós cuidamos de toda a copy estratégica do site e dos anúncios. A partir da nossa reunião inicial, estruturamos uma comunicação persuasiva focada em transmitir autoridade e gerar contatos."}}]}</script>
+</head>
+<body class="lock">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-a" viewBox="0 0 100 100"><path d="M50 15 L85 85 L65 85 L50 50 L35 85 L15 85 Z"/></symbol>
+</svg>
+
+<!-- Contador de entrada: 0 a 100% com a logo -->
+<div id="loader" aria-hidden="true">
+  <div class="lg">
+    <svg viewBox="0 0 100 100" fill="currentColor"><use href="#i-a"/></svg>
+    <div><b>AUREN</b><small>Digital Studio</small></div>
+  </div>
+  <div id="count">0<sup>%</sup></div>
+  <div id="bar"></div>
+</div>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap wide">
+    <div class="in">
+      <a href="#" class="brand" aria-label="AUREN Digital Studio, início">
+        <svg viewBox="0 0 100 100" fill="currentColor"><use href="#i-a"/></svg>
+        <span><b>AUREN</b><small>Digital Studio</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Projetos</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5598985159735&amp;text=Ol%C3%A1%21%20Vi%20o%20site%20da%20AUREN%20Digital%20Studio%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20gratuito%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Diagnóstico gratuito</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Principal (celular)">
+    <a href="#servicos">Serviços</a>
+    <a href="#portfolio">Projetos</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5598985159735&amp;text=Ol%C3%A1%21%20Vi%20o%20site%20da%20AUREN%20Digital%20Studio%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20gratuito%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Diagnóstico gratuito</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section id="sobre" class="hero" aria-labelledby="h1">
+  <div class="glyph" id="glyph" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#i-a"/></svg></div>
+  <div class="wrap wide">
+    <div class="hero-grid">
+      <div>
+        <p class="kicker hr" style="--d:.1s">Design, Estratégia &amp; Aquisição de Clientes</p>
+        <h1 id="h1">
+          <span class="line"><span style="--d:.2s">Sites de alto padrão</span></span>
+          <span class="line"><span style="--d:.3s">e tráfego pago que</span></span>
+          <span class="line"><span style="--d:.4s">transformam visitas</span></span>
+          <span class="line"><span style="--d:.5s">em clientes.</span></span>
+        </h1>
+        <p class="lead hr" style="--d:.75s">Ajudamos empresas e profissionais liberais a conquistarem autoridade no digital e a atraírem clientes qualificados todos os dias direto no WhatsApp.</p>
+        <div class="cta-row hr" style="--d:.95s">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5598985159735&amp;text=Ol%C3%A1%21%20Vi%20o%20site%20da%20AUREN%20Digital%20Studio%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20gratuito%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg>Solicitar diagnóstico gratuito</a>
+          <a class="btn btn-ghost" href="#portfolio">Ver projetos entregues <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="svc-list hr" style="--d:1.05s">
+        <a href="#servicos"><b>Posicionamento &amp; Sites</b><span>Estrutura sob medida para transmitir confiança imediata e converter visitantes.</span></a>
+        <a href="#servicos"><b>Gestão de Tráfego Pago</b><span>Anúncios estratégicos no Google e Meta para colocar sua marca diante de quem já quer contratar.</span></a>
+      </div>
+    </div>
+    <div class="proof hr" style="--d:1.2s">
+      <div><b>100%</b><span>Exclusividade</span></div>
+      <div><b>Alta</b><span>Performance</span></div>
+      <div><b>Estratégia</b><span>De conversão</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="services on-sand" aria-labelledby="h-serv">
+  <div class="wrap narrow">
+    <div class="rule rv">O que fazemos</div>
+    <h2 id="h-serv" class="rv" style="--d:.05s">A estrutura completa para vender mais no digital</h2>
+    <p class="intro rv" style="--d:.1s">De nada adianta ter um site bonito sem visitas, ou investir em anúncios e mandar o cliente para uma página amadora. Nós resolvemos as duas pontas.</p>
+    <div class="svc-cols">
+      <div class="rv">
+        <h3>Criação de Sites &amp; Landing Pages</h3>
+        <p>Desenvolvemos sites exclusivos, rápidos e 100% adaptados ao celular. Criados com foco em credibilidade e persuasão para que empresas e especialistas fechem mais contratos e agendamentos.</p>
+        <ul class="tags"><li>Design sob medida</li><li>Copywriting persuasivo</li><li>Botões diretos para WhatsApp</li></ul>
+      </div>
+      <div class="rv" style="--d:.12s">
+        <h3>Gestão de Tráfego Pago (Google &amp; Meta)</h3>
+        <p>Criamos e gerenciamos campanhas inteligentes para atrair exatamente o público que busca pelo seu serviço. Do clique no anúncio até a chegada do contato no seu comercial.</p>
+        <ul class="tags"><li>Google Ads (fundo de funil)</li><li>Meta Ads (Instagram e Facebook)</li><li>Otimização contínua</li></ul>
+      </div>
+    </div>
+    <div class="cta-row rv">
+      <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5598985159735&amp;text=Ol%C3%A1%21%20Vi%20o%20site%20da%20AUREN%20Digital%20Studio%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20gratuito%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg>Quero atrair mais clientes</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="processo" class="steps" aria-labelledby="h-proc">
+  <div class="wrap wide">
+    <div class="rule rv">Processo simples</div>
+    <h2 id="h-proc" class="rv" style="--d:.05s">Do diagnóstico ao seu site no ar sem dor de cabeça</h2>
+    <p class="lead rv" style="--d:.1s">Sabemos que você não tem tempo a perder. Cuidamos de toda a parte técnica e estratégica em três etapas rápidas:</p>
+    <ol class="step-grid">
+      <li class="step rv"><span class="n" aria-hidden="true">01</span><h3>Diagnóstico Rápido</h3><p>Reunião online de 15 minutos para entender o seu serviço, seu público e os objetivos do seu negócio.</p></li>
+      <li class="step rv" style="--d:.12s"><span class="n" aria-hidden="true">02</span><h3>Criação &amp; Copy</h3><p>Desenvolvemos o design sob medida, escrevemos os textos persuasivos e estruturamos as campanhas de anúncios.</p></li>
+      <li class="step rv" style="--d:.24s"><span class="n" aria-hidden="true">03</span><h3>No Ar &amp; Vendendo</h3><p>Publicamos seu site com alta velocidade e ativamos o tráfego pago para gerar contatos qualificados direto no seu WhatsApp.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PORTFÓLIO -->
+<section id="portfolio" class="portfolio" aria-labelledby="h-port">
+  <div class="wrap wide">
+    <div class="rule rv">Nosso Portfólio</div>
+    <h2 id="h-port" class="rv" style="--d:.05s">Projetos que elevam o nível de marcas e especialistas</h2>
+    <p class="lead rv" style="--d:.1s">Conheça algumas das plataformas que desenvolvemos para escritórios, clínicas, construtoras e profissionais de referência.</p>
+
+    <div class="grid">
+
+      <!-- C15 ENGENHARIA (destaque) -->
+      <article class="proj feature p12 rv">
+        <div class="frame">
+          <div class="urlbar"><i class="dots" aria-hidden="true"></i>
+            <a href="https://c15engenharia.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site da C15 Engenharia em nova aba"><svg viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+          <div class="shot">
+            <iframe data-src="https://c15engenharia.vercel.app/" title="Prévia do site da C15 Engenharia" tabindex="-1"></iframe>
+            <a class="shot-link" href="https://c15engenharia.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver o site da C15 Engenharia ao vivo"><span>Ver projeto ao vivo</span></a>
+          </div>
+          <div class="mob"><b>C15 Engenharia</b><span>Construção &amp; Engenharia</span></div>
+        </div>
+        <div style="display:grid;gap:1.25rem">
+          <div class="meta"><span><span class="badge">Em destaque</span>Construção &amp; Engenharia</span><em>Concluído</em></div>
+          <h3>C15 Engenharia — Construções Comerciais e Residenciais</h3>
+          <p>Site institucional de alto padrão criado para transmitir solidez técnica em obras comerciais e residenciais, com navegação direta para orçamentos no WhatsApp.</p>
+          <ul class="tags"><li>Vídeos de Obras</li><li>Foco em WhatsApp</li><li>100% Responsivo</li></ul>
+          <a class="visit" href="https://c15engenharia.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver projeto ao vivo: C15 Engenharia (abre em nova aba)">Ver projeto ao vivo</a>
+        </div>
+      </article>
+
+      <!-- ARAÚJO -->
+      <article class="proj p7 rv">
+        <div class="frame">
+          <div class="urlbar"><i class="dots" aria-hidden="true"></i>
+            <a href="https://sitearaujodireitoenegocios.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site Araújo Direito &amp; Negócios em nova aba"><svg viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+          <div class="shot">
+            <iframe data-src="https://sitearaujodireitoenegocios.vercel.app/" title="Prévia do site Araújo Direito &amp; Negócios" tabindex="-1"></iframe>
+            <a class="shot-link" href="https://sitearaujodireitoenegocios.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver o site Araújo Direito &amp; Negócios ao vivo"><span>Ver projeto ao vivo</span></a>
+          </div>
+          <div class="mob"><b>Araújo Direito &amp; Negócios</b><span>Advocacia Corporativa &amp; Consultoria Jurídica</span></div>
+        </div>
+        <div class="meta"><span>Advocacia &amp; Negócios</span><em>Concluído</em></div>
+        <h3>Araújo Direito &amp; Negócios — Plataforma Jurídica</h3>
+        <p>Posicionamento digital sob medida para escritório corporativo, estruturado para gerar credibilidade imediata e facilitar o agendamento de consultorias.</p>
+        <ul class="tags"><li>Posicionamento Premium</li><li>100% Responsivo</li><li>Foco em Conversão</li></ul>
+        <a class="visit" href="https://sitearaujodireitoenegocios.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver projeto ao vivo: Araújo Direito &amp; Negócios (abre em nova aba)">Ver projeto ao vivo</a>
+      </article>
+
+      <!-- ONIDA -->
+      <article class="proj p5 rv" style="--d:.12s">
+        <div class="frame">
+          <div class="urlbar"><i class="dots" aria-hidden="true"></i>
+            <a href="https://drmarcioonida.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site do Dr. Márcio Onida em nova aba"><svg viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+          <div class="shot">
+            <iframe data-src="https://drmarcioonida.vercel.app/" title="Prévia do site do Dr. Márcio Onida" tabindex="-1"></iframe>
+            <a class="shot-link" href="https://drmarcioonida.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver o site do Dr. Márcio Onida ao vivo"><span>Ver projeto ao vivo</span></a>
+          </div>
+          <div class="mob"><b>Dr. Márcio Onida</b><span>Plataforma Médica &amp; Agendamento</span></div>
+        </div>
+        <div class="meta"><span>Saúde &amp; Medicina</span><em>Concluído</em></div>
+        <h3>Dr. Márcio Onida — Landing Page Médica</h3>
+        <p>Landing page médica focada em autoridade clínica e agendamento ágil de consultas, oferecendo uma experiência clara e acolhedora ao paciente.</p>
+        <ul class="tags"><li>Design Premium</li><li>100% Responsivo</li><li>Integração WhatsApp</li></ul>
+        <a class="visit" href="https://drmarcioonida.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver projeto ao vivo: Dr. Márcio Onida (abre em nova aba)">Ver projeto ao vivo</a>
+      </article>
+
+      <!-- ANA ARAÚJO -->
+      <article class="proj rev p12 rv">
+        <div class="frame">
+          <div class="urlbar"><i class="dots" aria-hidden="true"></i>
+            <a href="https://siteanaaraujoarquiteta.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site de Ana Araújo Arquiteta em nova aba"><svg viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+          <div class="shot">
+            <iframe data-src="https://siteanaaraujoarquiteta.vercel.app/" title="Prévia do site de Ana Araújo Arquiteta" tabindex="-1"></iframe>
+            <a class="shot-link" href="https://siteanaaraujoarquiteta.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver o site de Ana Araújo Arquiteta ao vivo"><span>Ver projeto ao vivo</span></a>
+          </div>
+          <div class="mob"><b>Ana Araújo Arquiteta</b><span>Arquitetura &amp; Design de Interiores</span></div>
+        </div>
+        <div style="display:grid;gap:1.25rem">
+          <div class="meta"><span>Arquitetura &amp; Design</span><em>Concluído</em></div>
+          <h3>Ana Araújo — Arquitetura e Interiores</h3>
+          <p>Portfólio digital minimalista projetado para valorizar projetos autorais e atrair clientes de alto padrão.</p>
+          <ul class="tags"><li>Estética Minimalista</li><li>Galeria de Projetos</li><li>Layout Fluido</li></ul>
+          <a class="visit" href="https://siteanaaraujoarquiteta.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ver projeto ao vivo: Ana Araújo Arquitetura (abre em nova aba)">Ver projeto ao vivo</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais" class="diff" aria-labelledby="h-diff">
+  <div class="wrap">
+    <div class="diff-grid">
+      <div>
+        <div class="rule rv">Por que escolher a AUREN</div>
+        <h2 id="h-diff" class="rv" style="--d:.05s">Pare de perder clientes para concorrentes menos qualificados</h2>
+        <p class="lead rv" style="--d:.1s">Quando um cliente pesquisa pelo seu nome ou empresa e encontra um site lento ou desatualizado, a confiança cai na hora. Na <strong style="color:var(--sand)">AUREN Digital Studio</strong>, construímos uma vitrine digital à altura da qualidade do seu trabalho.</p>
+      </div>
+      <ol class="ledger">
+        <li class="rv"><span class="n" aria-hidden="true">01</span><div><h3>Posicionamento de Autoridade</h3><p>Design estratégico que comunica profissionalismo desde o primeiro segundo, valorizando o preço do seu serviço.</p></div></li>
+        <li class="rv"><span class="n" aria-hidden="true">02</span><div><h3>Projetos 100% Sob Medida</h3><p>Nada de modelos prontos e genéricos. Cada página é desenhada para a identidade e os objetivos do seu negócio.</p></div></li>
+        <li class="rv"><span class="n" aria-hidden="true">03</span><div><h3>Foco Total em Conversão</h3><p>Textos persuasivos e arquitetura pensada para guiar o visitante sem distrações até o seu WhatsApp ou agenda.</p></div></li>
+        <li class="rv"><span class="n" aria-hidden="true">04</span><div><h3>Velocidade e Estabilidade</h3><p>Sites leves, seguros e otimizados para abrir instantaneamente no celular, evitando que você pague por cliques perdidos.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="faq-grid">
+      <div>
+        <div class="rule rv">Dúvidas frequentes</div>
+        <h2 id="h-faq" class="rv" style="--d:.05s">Tudo o que você precisa saber antes de começar</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item rv">
+          <h3><button type="button" class="faq-q" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"><span>Em quanto tempo meu site fica pronto?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Landing pages de alta conversão ficam prontas em média de 7 a 10 dias úteis. Sites institucionais completos levam de 12 a 20 dias úteis, dependendo da complexidade e do envio de materiais.</p></div></div>
+        </div>
+        <div class="faq-item rv" style="--d:0.06s">
+          <h3><button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span>Posso contratar apenas o site ou apenas a gestão de tráfego pago?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>Sim. Você pode contratar os serviços separadamente conforme a necessidade atual do seu negócio, ou unir os dois para ter a estrutura completa de atração e conversão.</p></div></div>
+        </div>
+        <div class="faq-item rv" style="--d:0.12s">
+          <h3><button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span>Como funciona o investimento nos anúncios (Google e Meta)?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>O valor investido diretamente nas plataformas (Google Ads e Instagram/Facebook) é pago por você direto à ferramenta, com total transparência. Nós cuidamos de toda a estratégia, criação e otimização diária das campanhas.</p></div></div>
+        </div>
+        <div class="faq-item rv" style="--d:0.18s">
+          <h3><button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span>Vocês cuidam dos textos (copy) ou eu preciso escrever?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>Nós cuidamos de toda a copy estratégica do site e dos anúncios. A partir da nossa reunião inicial, estruturamos uma comunicação persuasiva focada em transmitir autoridade e gerar contatos.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="contact" aria-labelledby="h-cta">
+  <div class="wrap wide">
+    <div class="rule rv">Próximo passo</div>
+    <h2 id="h-cta" class="rv" style="--d:.05s">Pronto para profissionalizar sua presença digital e gerar mais contatos?</h2>
+    <p class="lead rv" style="--d:.1s">Fale com a <strong style="color:var(--sand)">AUREN Digital Studio</strong> pelo WhatsApp. Vamos entender o momento do seu negócio e apresentar a melhor estrutura de site e tráfego pago para você crescer com previsibilidade.</p>
+    <div class="cta-row rv" style="--d:.15s">
+      <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5598985159735&amp;text=Ol%C3%A1%21%20Vi%20o%20site%20da%20AUREN%20Digital%20Studio%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20gratuito%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg>Iniciar conversa no WhatsApp</a>
+    </div>
+    <p class="micro rv" style="--d:.2s">Atendimento rápido e sem compromisso.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap wide">
+    <div class="foot">
+      <p><b>AUREN DIGITAL STUDIO</b>Websites, Tráfego Pago &amp; Experiências Digitais</p>
+      <p>© <span id="year"></span> AUREN Digital Studio. Todos os direitos reservados.</p>
+    </div>
+    <div class="word" id="word" aria-hidden="true">AUREN</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var body = document.body, loader = document.getElementById('loader');
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Menu mobile */
+  var burger = document.getElementById('burger'), mnav = document.getElementById('mnav');
+  burger.addEventListener('click', function(){
+    var open = mnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  });
+  mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){
+    mnav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }); });
+
+  /* Prévias: escala e carregamento sob demanda */
+  var shots = document.querySelectorAll('.shot');
+  function scaleShots(){ shots.forEach(function(s){ if(s.clientWidth){ s.style.setProperty('--s', s.clientWidth/1280); } }); }
+  scaleShots(); window.addEventListener('resize', scaleShots);
+  if('IntersectionObserver' in window){
+    var lazy = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(e.isIntersecting){ var f = e.target.querySelector('iframe'); if(f && !f.src){ f.src = f.dataset.src; } scaleShots(); lazy.unobserve(e.target); }
+    }); }, {rootMargin:'400px'});
+    shots.forEach(function(s){ lazy.observe(s); });
+  } else { shots.forEach(function(s){ var f=s.querySelector('iframe'); f.src=f.dataset.src; }); }
+
+  /* Entradas ao rolar */
+  var revealed = document.querySelectorAll('.rv, .rule, .word');
+  function showAll(){ revealed.forEach(function(el){ el.classList.add('in'); }); }
+  if(reduce || !('IntersectionObserver' in window)){ showAll(); }
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.15, rootMargin:'0px 0px -6% 0px'});
+    revealed.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Glifo do hero com parallax leve */
+  var glyph = document.getElementById('glyph'), ticking = false;
+  if(!reduce){
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      requestAnimationFrame(function(){ glyph.style.transform = 'translateY(' + (window.scrollY * .18) + 'px)'; ticking = false; });
+    }, {passive:true});
+  }
+
+  /* Contador 0 → 100% antes do hero */
+  function start(){
+    body.classList.remove('lock');
+    if(loader){ loader.addEventListener('transitionend', function(){ loader.remove(); }, {once:true}); }
+    body.classList.add('ready');
+  }
+  if(reduce || !loader){ if(loader) loader.remove(); body.classList.remove('lock'); body.classList.add('ready'); return; }
+
+  var num = document.getElementById('count'), bar = document.getElementById('bar');
+  var t0 = performance.now(), DUR = 2000, loaded = document.readyState === 'complete', finished = false;
+  window.addEventListener('load', function(){ loaded = true; });
+  function ease(t){ return 1 - Math.pow(1 - t, 3); }
+  function tick(now){
+    var p = Math.min((now - t0) / DUR, 1), v = Math.round(ease(p) * 100);
+    if(!loaded && v > 99) v = 99;
+    num.firstChild.nodeValue = v; bar.style.transform = 'scaleX(' + v/100 + ')';
+    if(v >= 100){ finish(); return; }
+    requestAnimationFrame(tick);
+  }
+  function finish(){
+    if(finished) return; finished = true;
+    setTimeout(function(){ loader.classList.add('done'); setTimeout(start, 350); }, 280);
+  }
+  requestAnimationFrame(tick);
+  setTimeout(function(){ if(!finished){ num.firstChild.nodeValue = 100; bar.style.transform='scaleX(1)'; finish(); } }, 6000);
+})();
+</script>
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=5598985159735&amp;text=Ol%C3%A1%21%20Vi%20o%20site%20da%20AUREN%20Digital%20Studio%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20gratuito%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<script>
+(function(){
+  var items = document.querySelectorAll('.faq-item');
+  items.forEach(function(it){
+    var btn = it.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = !it.classList.contains('open');
+      items.forEach(function(o){
+        if(o !== it){ o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false'); }
+      });
+      it.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+<noscript><style>#loader{display:none!important}body.lock{overflow:auto}</style></noscript>
+</body>
+</html>
